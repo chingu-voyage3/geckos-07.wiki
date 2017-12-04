@@ -1,5 +1,5 @@
 # state.currentLevel (Status: In Development)
-Stores information for the current level that the player is on. This information includes rows, boxWidth, and boxHeight. This information is gathered by calling App.getLevelRows.
+Stores information for the current level that the player is on. This information includes rows, boxWidth, and boxHeight. This information is gathered by calling `App.getLevelRows()`.
 ## Rows
 Stores map-related information for the current level in the form of startX: int, startY: int, endX: int.
 ### state.currentLevel.rows.startX
